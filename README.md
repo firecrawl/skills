@@ -29,12 +29,14 @@ npx -y firecrawl-cli@latest init
 | Core | [`skills/core/`](./skills/core) | The Firecrawl primitives for live web work during an agent session (search, scrape, crawl, interact — via the CLI or MCP), plus the research paper index and developer index skills | [`firecrawl/cli`](https://github.com/firecrawl/cli/tree/main/skills) |
 | Build | [`skills/build/`](./skills/build) | Integrating Firecrawl APIs into product code: SDKs, REST, endpoint selection, API keys | [`firecrawl/firecrawl`](https://github.com/firecrawl/firecrawl/tree/main/skills) (`skills/`) |
 | Workflows | [`skills/workflows/`](./skills/workflows) | End-to-end session recipes: lead gen, deep research, SEO audit, knowledge bases, and more | [`firecrawl/firecrawl-workflows`](https://github.com/firecrawl/firecrawl-workflows) |
+| Alexandria | [`skills/alexandria/`](./skills/alexandria) | Ready-made data workflows from [Firecrawl Alexandria](https://alexandria.firecrawl.dev): prospect lists, market screens, due diligence and more, each chaining Alexandria data tools | [alexandria.firecrawl.dev/tools](https://alexandria.firecrawl.dev/tools) (generated) |
 
 ## Contributing: where does my PR go?
 
 - **Core skills, including the research and developer index skills** → PR [`firecrawl/cli`](https://github.com/firecrawl/cli).
 - **Build/SDK skills** → PR [`firecrawl/firecrawl`](https://github.com/firecrawl/firecrawl) (`skills/`).
 - **Workflow skills** → PR [`firecrawl/firecrawl-workflows`](https://github.com/firecrawl/firecrawl-workflows).
+- **Alexandria skills** are generated from the [Alexandria](https://alexandria.firecrawl.dev/tools) catalogue; they are not accepted as pull requests.
 
 Do not submit changes to files under `skills/` in this catalog. CI replaces those directories during the next source sync. Repository-level metadata is maintained here.
 
@@ -63,6 +65,10 @@ Skills that teach agents the [Firecrawl CLI](https://github.com/firecrawl/cli) f
 
 End-to-end recipes such as [`firecrawl-lead-gen`](./skills/workflows/firecrawl-lead-gen), [`firecrawl-deep-research`](./skills/workflows/firecrawl-deep-research), [`firecrawl-seo-audit`](./skills/workflows/firecrawl-seo-audit), [`firecrawl-competitive-intel`](./skills/workflows/firecrawl-competitive-intel), and more — see [`skills/workflows/`](./skills/workflows) for the full set, and [`firecrawl-workflows`](./skills/workflows/firecrawl-workflows) for the umbrella skill and authoring guide.
 
+### Alexandria (`skills/alexandria/`)
+
+Every public workflow on [Firecrawl Alexandria](https://alexandria.firecrawl.dev), one skill per page at [alexandria.firecrawl.dev/tools](https://alexandria.firecrawl.dev/tools), such as [`search-first-prospect-list`](./skills/alexandria/search-first-prospect-list) and [`work-email-waterfall`](./skills/alexandria/work-email-waterfall). Each one chains Alexandria data tools into a single task, run with the Firecrawl CLI or MCP as [`firecrawl-alexandria`](./skills/core/firecrawl-alexandria) describes. See [`skills/alexandria/`](./skills/alexandria) for the full list; it is regenerated whenever the catalogue changes.
+
 ## MCP Server
 
 The plugin includes Firecrawl MCP configuration for the official [Firecrawl MCP server](https://github.com/firecrawl/firecrawl-mcp-server), so editors that support bundled MCP metadata can wire Firecrawl tools with `FIRECRAWL_API_KEY`.
@@ -88,6 +94,7 @@ Get your API key at [firecrawl.dev/app](https://www.firecrawl.dev/app). If you d
 - **"Query published research papers or developer docs indexes"** → index skills (`skills/core/`)
 - **"Add Firecrawl to this codebase"** → build skills (`skills/build/`)
 - **"Run an end-to-end task like lead gen or deep research"** → workflow skills (`skills/workflows/`)
+- **"Run a ready-made data workflow from Alexandria, like a prospect list or a market screen"** → Alexandria skills (`skills/alexandria/`)
 
 Both usage paths follow Firecrawl's onboarding skill (same install, different use cases): [firecrawl.dev/agent-onboarding/SKILL.md](https://www.firecrawl.dev/agent-onboarding/SKILL.md).
 
