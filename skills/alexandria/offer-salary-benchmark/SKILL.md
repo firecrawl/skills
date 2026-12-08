@@ -26,8 +26,8 @@ For one title in one US city. The normalised title and location from steps 1 and
 
 ## 3. Official wages
 
-5. Find the Occupational Employment and Wage Statistics series for the occupation and metro with @[BLS · Series search](alexandria:bls-gov/economic-statistics/bls_series_search) (survey oe).
-6. Read the annual mean and percentile wage series with @[BLS · Series](alexandria:bls-gov/economic-statistics/bls_series). These lag by about a year.
+5. Map the title to an occupation code with @[O*NET OnLine · Search occupations](alexandria:onetonline-org/occupations/search_occupations) (match closest). Pick the code whose title fits the role best, and say so when the nearest code is broader.
+6. Read the Occupational Employment and Wage Statistics percentiles with @[O*NET OnLine · Get local wages](alexandria:onetonline-org/occupations/get_local_wages), passing the city's ZIP code for its metro area (or the state code for a state row), and label the figure metro or state. These lag by about a year.
 7. Read CPIAUCSL with @[FRED · Series observations](alexandria:fred/series/observations) (units pc1) to age the BLS figures to today.
 
 ## Write the benchmark

@@ -113,6 +113,7 @@ Generated from the Alexandria catalogue on every change there; do not edit here.
 | [`foreign-currency-payment-timing-check`](./foreign-currency-payment-timing-check/SKILL.md) | [Foreign currency payment timing check](https://alexandria.firecrawl.dev/tools/foreign-currency-payment-timing-check) | finance |
 | [`foreign-supplier-ownership-and-sanctions-screen`](./foreign-supplier-ownership-and-sanctions-screen/SKILL.md) | [Foreign supplier ownership and sanctions screen](https://alexandria.firecrawl.dev/tools/foreign-supplier-ownership-and-sanctions-screen) | government |
 | [`formulary-addition-evidence-pack`](./formulary-addition-evidence-pack/SKILL.md) | [Formulary addition evidence pack](https://alexandria.firecrawl.dev/tools/formulary-addition-evidence-pack) | healthcare |
+| [`fresh-job-search`](./fresh-job-search/SKILL.md) | [Fresh job search](https://alexandria.firecrawl.dev/tools/fresh-job-search) | jobs |
 | [`freshly-funded-hiring-shortlist`](./freshly-funded-hiring-shortlist/SKILL.md) | [Freshly funded hiring shortlist](https://alexandria.firecrawl.dev/tools/freshly-funded-hiring-shortlist) | jobs |
 | [`funding-trigger-prospect-list`](./funding-trigger-prospect-list/SKILL.md) | [Funding trigger prospect list](https://alexandria.firecrawl.dev/tools/funding-trigger-prospect-list) | enrichment |
 | [`fx-headwind-estimate`](./fx-headwind-estimate/SKILL.md) | [FX headwind estimate](https://alexandria.firecrawl.dev/tools/fx-headwind-estimate) | finance |
