@@ -161,6 +161,7 @@ Generated from the Alexandria catalogue on every change there; do not edit here.
 | [`mosquito-borne-disease-season-outlook`](./mosquito-borne-disease-season-outlook/SKILL.md) | [Mosquito-borne disease season outlook](https://alexandria.firecrawl.dev/tools/mosquito-borne-disease-season-outlook) | healthcare |
 | [`municipal-energy-upgrade-prospect-list`](./municipal-energy-upgrade-prospect-list/SKILL.md) | [Municipal energy upgrade prospect list](https://alexandria.firecrawl.dev/tools/municipal-energy-upgrade-prospect-list) | energy |
 | [`music-discovery-from-charts`](./music-discovery-from-charts/SKILL.md) | [Music discovery from charts](https://alexandria.firecrawl.dev/tools/music-discovery-from-charts) | music |
+| [`national-park-trip-plan`](./national-park-trip-plan/SKILL.md) | [National park trip plan](https://alexandria.firecrawl.dev/tools/national-park-trip-plan) | travel |
 | [`network-adequacy-gap-check-for-a-county`](./network-adequacy-gap-check-for-a-county/SKILL.md) | [Network adequacy gap check for a county](https://alexandria.firecrawl.dev/tools/network-adequacy-gap-check-for-a-county) | healthcare |
 | [`new-car-dealer-quote-benchmark`](./new-car-dealer-quote-benchmark/SKILL.md) | [New car dealer quote benchmark](https://alexandria.firecrawl.dev/tools/new-car-dealer-quote-benchmark) | automotive |
 | [`new-grad-employer-outreach-list`](./new-grad-employer-outreach-list/SKILL.md) | [New-grad employer outreach list](https://alexandria.firecrawl.dev/tools/new-grad-employer-outreach-list) | jobs |
