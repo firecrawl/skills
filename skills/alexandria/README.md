@@ -63,6 +63,7 @@ Generated from the Alexandria catalogue on every change there; do not edit here.
 | [`country-power-transition-benchmark`](./country-power-transition-benchmark/SKILL.md) | [Country power transition benchmark](https://alexandria.firecrawl.dev/tools/country-power-transition-benchmark) | energy |
 | [`county-credit-snapshot-for-a-municipal-bond`](./county-credit-snapshot-for-a-municipal-bond/SKILL.md) | [County credit snapshot for a municipal bond](https://alexandria.firecrawl.dev/tools/county-credit-snapshot-for-a-municipal-bond) | finance |
 | [`creative-fatigue-replacement-brief`](./creative-fatigue-replacement-brief/SKILL.md) | [Creative fatigue replacement brief](https://alexandria.firecrawl.dev/tools/creative-fatigue-replacement-brief) | marketing |
+| [`creator-outlier-research`](./creator-outlier-research/SKILL.md) | [Creator outlier research](https://alexandria.firecrawl.dev/tools/creator-outlier-research) | creators |
 | [`creator-outreach-list`](./creator-outreach-list/SKILL.md) | [Creator outreach list](https://alexandria.firecrawl.dev/tools/creator-outreach-list) | enrichment |
 | [`crm-account-data-refresh`](./crm-account-data-refresh/SKILL.md) | [CRM account data refresh](https://alexandria.firecrawl.dev/tools/crm-account-data-refresh) | enrichment |
 | [`crm-export-bulk-match`](./crm-export-bulk-match/SKILL.md) | [CRM export bulk match](https://alexandria.firecrawl.dev/tools/crm-export-bulk-match) | enrichment |
