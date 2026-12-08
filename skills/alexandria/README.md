@@ -151,6 +151,7 @@ Generated from the Alexandria catalogue on every change there; do not edit here.
 | [`loan-player-progress-report`](./loan-player-progress-report/SKILL.md) | [Loan player progress report](https://alexandria.firecrawl.dev/tools/loan-player-progress-report) | sports |
 | [`lobbying-to-vote-influence-map`](./lobbying-to-vote-influence-map/SKILL.md) | [Lobbying-to-vote influence map](https://alexandria.firecrawl.dev/tools/lobbying-to-vote-influence-map) | government |
 | [`lookalike-accounts-from-best-customers`](./lookalike-accounts-from-best-customers/SKILL.md) | [Lookalike accounts from best customers](https://alexandria.firecrawl.dev/tools/lookalike-accounts-from-best-customers) | enrichment |
+| [`meal-calorie-and-macro-estimate`](./meal-calorie-and-macro-estimate/SKILL.md) | [Meal calorie and macro estimate](https://alexandria.firecrawl.dev/tools/meal-calorie-and-macro-estimate) | nutrition |
 | [`measles-resurgence-early-warning`](./measles-resurgence-early-warning/SKILL.md) | [Measles resurgence early warning](https://alexandria.firecrawl.dev/tools/measles-resurgence-early-warning) | healthcare |
 | [`medical-device-recall-and-510-k-lineage-check`](./medical-device-recall-and-510-k-lineage-check/SKILL.md) | [Medical device recall and 510(k) lineage check](https://alexandria.firecrawl.dev/tools/medical-device-recall-and-510-k-lineage-check) | healthcare |
 | [`medtech-country-entry-health-system-scan`](./medtech-country-entry-health-system-scan/SKILL.md) | [Medtech country entry health-system scan](https://alexandria.firecrawl.dev/tools/medtech-country-entry-health-system-scan) | healthcare |
@@ -158,6 +159,7 @@ Generated from the Alexandria catalogue on every change there; do not edit here.
 | [`mlb-pitcher-scouting-report`](./mlb-pitcher-scouting-report/SKILL.md) | [MLB pitcher scouting report](https://alexandria.firecrawl.dev/tools/mlb-pitcher-scouting-report) | sports |
 | [`mosquito-borne-disease-season-outlook`](./mosquito-borne-disease-season-outlook/SKILL.md) | [Mosquito-borne disease season outlook](https://alexandria.firecrawl.dev/tools/mosquito-borne-disease-season-outlook) | healthcare |
 | [`municipal-energy-upgrade-prospect-list`](./municipal-energy-upgrade-prospect-list/SKILL.md) | [Municipal energy upgrade prospect list](https://alexandria.firecrawl.dev/tools/municipal-energy-upgrade-prospect-list) | energy |
+| [`music-discovery-from-charts`](./music-discovery-from-charts/SKILL.md) | [Music discovery from charts](https://alexandria.firecrawl.dev/tools/music-discovery-from-charts) | music |
 | [`network-adequacy-gap-check-for-a-county`](./network-adequacy-gap-check-for-a-county/SKILL.md) | [Network adequacy gap check for a county](https://alexandria.firecrawl.dev/tools/network-adequacy-gap-check-for-a-county) | healthcare |
 | [`new-car-dealer-quote-benchmark`](./new-car-dealer-quote-benchmark/SKILL.md) | [New car dealer quote benchmark](https://alexandria.firecrawl.dev/tools/new-car-dealer-quote-benchmark) | automotive |
 | [`new-grad-employer-outreach-list`](./new-grad-employer-outreach-list/SKILL.md) | [New-grad employer outreach list](https://alexandria.firecrawl.dev/tools/new-grad-employer-outreach-list) | jobs |
@@ -244,6 +246,7 @@ Generated from the Alexandria catalogue on every change there; do not edit here.
 | [`vaping-policy-impact-snapshot`](./vaping-policy-impact-snapshot/SKILL.md) | [Vaping policy impact snapshot](https://alexandria.firecrawl.dev/tools/vaping-policy-impact-snapshot) | healthcare |
 | [`vineyard-harvest-timing-and-smoke-risk`](./vineyard-harvest-timing-and-smoke-risk/SKILL.md) | [Vineyard harvest timing and smoke risk](https://alexandria.firecrawl.dev/tools/vineyard-harvest-timing-and-smoke-risk) | agriculture |
 | [`webinar-topic-validation`](./webinar-topic-validation/SKILL.md) | [Webinar topic validation](https://alexandria.firecrawl.dev/tools/webinar-topic-validation) | marketing |
+| [`website-seo-health-check`](./website-seo-health-check/SKILL.md) | [Website SEO health check](https://alexandria.firecrawl.dev/tools/website-seo-health-check) | seo |
 | [`weekly-crude-balance-and-positioning`](./weekly-crude-balance-and-positioning/SKILL.md) | [Weekly crude balance and positioning](https://alexandria.firecrawl.dev/tools/weekly-crude-balance-and-positioning) | energy |
 | [`wildfire-shutoff-exposure-for-a-utility`](./wildfire-shutoff-exposure-for-a-utility/SKILL.md) | [Wildfire shutoff exposure for a utility](https://alexandria.firecrawl.dev/tools/wildfire-shutoff-exposure-for-a-utility) | energy |
 | [`wildfire-smoke-sensitive-site-alert-list`](./wildfire-smoke-sensitive-site-alert-list/SKILL.md) | [Wildfire smoke sensitive-site alert list](https://alexandria.firecrawl.dev/tools/wildfire-smoke-sensitive-site-alert-list) | healthcare |
