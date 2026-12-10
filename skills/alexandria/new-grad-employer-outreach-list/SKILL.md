@@ -22,7 +22,7 @@ For one discipline (for example computer science, mechanical engineering, financ
 
 2. List accelerator companies hiring with @[Y Combinator · Search](alexandria:ycombinator-com/companies/search) (hiring true, region, industry) and read their roles with @[Y Combinator · Jobs](alexandria:ycombinator-com/companies/jobs) (slug). Keep intern, new grad and junior roles.
 3. Search entry-level postings at funded companies with @[Built In · Search](alexandria:builtin-com/jobs/search) (query the discipline plus entry level or intern) and read details with @[Built In · Job](alexandria:builtin-com/jobs/job) (url) for pay and location.
-4. For companies on Greenhouse, count entry-level openings with @[Greenhouse · Search](alexandria:greenhouse-io/jobs/search) (board_token, keyword intern or new grad).
+4. For companies on Greenhouse, count entry-level openings with @[Greenhouse · Search](alexandria:greenhouse-io/jobs/search) (board_token, keyword intern or new grad). For companies not on Greenhouse, run @[Hirebase · Job search](alexandria:hirebase/jobs/search) (company_domain the domain, job_types ["Internship"], limit 10, paging until total_count is read) and keep titles naming intern, new grad, graduate or early career. Leave out experience Entry: it returns mid-level and senior roles. 2 credits per job returned.
 
 ## 3. Size them
 

@@ -12,12 +12,12 @@ metadata:
 
 # Competitor team build-out tracker
 
-For one competitor with a Greenhouse board (board token) and its careers page URL. Openings by team, and how they changed, show where a company is investing.
+For one competitor with its domain, its Greenhouse board token when it has one, and its careers page URL. Openings by team, and how they changed, show where a company is investing.
 
 ## 1. Today
 
-1. Read openings by department with @[Greenhouse · Departments](alexandria:greenhouse-io/jobs/departments) (board_token, include_jobs true). Carry count and locations per department.
-2. Read offices with @[Greenhouse · Offices](alexandria:greenhouse-io/jobs/offices) (board_token) for new locations.
+1. Read openings by department with @[Greenhouse · Departments](alexandria:greenhouse-io/jobs/departments) (board_token, include_jobs true). Carry count and locations per department. If the competitor is not on Greenhouse, run @[Hirebase · Job search](alexandria:hirebase/jobs/search) (company_domain, limit 1): total_count is its open roles. Then run it once per team of interest with job_category (such as Software Engineer Jobs or Sales Jobs), limit 1, for that count. These are Hirebase's categories, not the company's departments, and they overlap: report them by name and never sum them.
+2. On Greenhouse, read offices with @[Greenhouse · Offices](alexandria:greenhouse-io/jobs/offices) (board_token) for new locations. Otherwise skip this step and say office data is not available.
 
 ## 2. Before
 

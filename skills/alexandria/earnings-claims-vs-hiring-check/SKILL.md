@@ -20,7 +20,7 @@ For one listed company, given ticker, exchange and its career site URL. Claims f
 
 ## 2. Where they are hiring
 
-2. If the site is Workday, run @[Workday · Search jobs](alexandria:myworkdayjobs-com/jobs/search_jobs) (career_site) with no query and read the facets: openings by job category and location. If it is Greenhouse, read @[Greenhouse · Departments](alexandria:greenhouse-io/jobs/departments) (board_token, include_jobs true).
+2. If the site is Workday, run @[Workday · Search jobs](alexandria:myworkdayjobs-com/jobs/search_jobs) (career_site) with no query and read the facets: openings by job category and location. If it is Greenhouse, read @[Greenhouse · Departments](alexandria:greenhouse-io/jobs/departments) (board_token, include_jobs true). Otherwise run @[Hirebase · Job search](alexandria:hirebase/jobs/search) (company_domain, limit 1) for the total in total_count, and once per claim area with job_category (such as Engineering Jobs or Sales Jobs) and limit 1 for its count in total_count. Hirebase categories overlap, so never sum them.
 3. For each claim, search again with a keyword (for example the product name or "AI") and record the count, or apply the location facet for regional claims.
 
 ## 3. Does the money agree
