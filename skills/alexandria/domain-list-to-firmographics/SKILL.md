@@ -20,7 +20,7 @@ For a list of domains, in any format.
 
 ## Enrich
 
-2. Enrich in batches (up to 10 synchronously, or up to 500 per job with `async: true`) with @[Apollo · Bulk company enrichment](alexandria:apollo/companies/bulk-enrich) (domains[]).
+2. Enrich up to 500 domains per batch (synchronously or with `async: true`) with @[Apollo · Bulk company enrichment](alexandria:apollo/companies/bulk-enrich) (domains[]).
 3. Fill gaps with @[People Data Labs · Company enrichment](alexandria:people-data-labs/company/enrich) (website).
 4. For domains still unmatched, try @[Data Legion · Company enrichment (base)](alexandria:datalegion/companies/enrich-base) (domain).
 
