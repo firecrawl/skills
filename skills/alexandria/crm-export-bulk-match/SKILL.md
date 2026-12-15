@@ -16,7 +16,7 @@ For an export of known contacts (name, company domain, email or LinkedIn URL whe
 
 ## 1. Match in batches
 
-1. Send the rows ten at a time to @[Apollo · Bulk people enrichment](alexandria:apollo/people/bulk-match) (details with name and domain, linkedin_url or email when held). Leave reveal_personal_emails off.
+1. Send the rows ten at a time synchronously (or up to 500 per job with `async: true`) to @[Apollo · Bulk people enrichment](alexandria:apollo/people/bulk-match) (details with name and domain, linkedin_url or email when held). Leave reveal_personal_emails off.
 2. Keep the matched title, company and email, and note rows whose matched company differs from the export.
 
 ## 2. Fill the misses

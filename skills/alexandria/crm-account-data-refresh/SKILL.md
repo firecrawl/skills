@@ -16,7 +16,7 @@ For an export of CRM accounts (domain, plus the industry, headcount, location an
 
 ## Re-enrich
 
-1. Send domains in batches to @[Apollo · Bulk company enrichment](alexandria:apollo/companies/bulk-enrich) (domains[]) for headcount, industry, location and technologies.
+1. Send domains in batches (up to 10 synchronously, or up to 500 per job with `async: true`) to @[Apollo · Bulk company enrichment](alexandria:apollo/companies/bulk-enrich) (domains[]) for headcount, industry, location and technologies.
 2. Fill missing or conflicting fields with @[People Data Labs · Company enrichment](alexandria:people-data-labs/company/enrich) (website) and keep its likelihood score.
 3. For accounts neither source matches, try @[Data Legion · Company enrichment (base)](alexandria:datalegion/companies/enrich-base) (domain or name).
 
