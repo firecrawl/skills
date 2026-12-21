@@ -12,7 +12,7 @@ metadata:
 
 # Creator outlier research
 
-For a channel handle, a list of competitor channels, or a niche topic, plus the window (default: uploads from the last 90 days for a channel, this week or this month for a topic). Everything here is public data: there is no watch time, retention, traffic source, revenue or keyword volume, so never estimate them.
+For a channel handle, a list of competitor channels, or a niche topic, plus the window (default: uploads from the last 90 days for a channel, this week or this month for a topic). Everything here is public data: there is no watch time, retention or traffic source, so never estimate them. For a keyword volume estimate, an ad earnings range or similar channels and thumbnails, use the Creator YouTube intel skill.
 
 ## 1. Collect each channel's uploads
 

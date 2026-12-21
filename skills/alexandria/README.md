@@ -65,6 +65,7 @@ Generated from the Alexandria catalogue on every change there; do not edit here.
 | [`creative-fatigue-replacement-brief`](./creative-fatigue-replacement-brief/SKILL.md) | [Creative fatigue replacement brief](https://alexandria.firecrawl.dev/tools/creative-fatigue-replacement-brief) | marketing |
 | [`creator-outlier-research`](./creator-outlier-research/SKILL.md) | [Creator outlier research](https://alexandria.firecrawl.dev/tools/creator-outlier-research) | creators |
 | [`creator-outreach-list`](./creator-outreach-list/SKILL.md) | [Creator outreach list](https://alexandria.firecrawl.dev/tools/creator-outreach-list) | enrichment |
+| [`creator-youtube-intel`](./creator-youtube-intel/SKILL.md) | [Creator YouTube intel](https://alexandria.firecrawl.dev/tools/creator-youtube-intel) | creators |
 | [`crm-account-data-refresh`](./crm-account-data-refresh/SKILL.md) | [CRM account data refresh](https://alexandria.firecrawl.dev/tools/crm-account-data-refresh) | enrichment |
 | [`crm-export-bulk-match`](./crm-export-bulk-match/SKILL.md) | [CRM export bulk match](https://alexandria.firecrawl.dev/tools/crm-export-bulk-match) | enrichment |
 | [`crop-hail-claim-weather-verification`](./crop-hail-claim-weather-verification/SKILL.md) | [Crop hail claim weather verification](https://alexandria.firecrawl.dev/tools/crop-hail-claim-weather-verification) | agriculture |
