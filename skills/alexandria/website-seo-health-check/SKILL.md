@@ -1,6 +1,6 @@
 ---
 name: website-seo-health-check
-description: "Use when a marketer or founder asks how a website is doing in search, where its traffic comes from and what to fix, without access to its Search Console. Reads domain authority, ranking keywords and top pages, backlinks, traffic and channel mix, and the closest search competitors, then returns a prioritized fix and opportunity list."
+description: "Use when a marketer or founder asks how a website is doing in search, where its traffic comes from and what to fix, without access to its Search Console. Reads referring domains, ranking keywords and top pages, backlinks, traffic and channel mix, and the closest search competitors, then returns a prioritized fix and opportunity list."
 metadata:
   title: "Website SEO health check"
   category: "seo"
@@ -14,10 +14,10 @@ metadata:
 
 For one domain and, optionally, a market (country) and a short list of known competitors. Third-party tools estimate; they are not the site's own Search Console numbers, so say so in the report.
 
-## 1. Authority and links
+## 1. Links
 
-1. Read @[Moz · Metrics](alexandria:moz/domains/metrics) for domain authority, spam score and linking root domains.
-2. Read @[DataForSEO · Backlinks summary](alexandria:dataforseo/backlinks/summary) and @[DataForSEO · Referring domains](alexandria:dataforseo/backlinks/referring-domains): new and lost referring domains are the trend that matters.
+1. Read @[DataForSEO · Backlinks summary](alexandria:dataforseo/backlinks/summary) for the domain's rank, backlink spam score and referring domain count.
+2. Read @[DataForSEO · Referring domains](alexandria:dataforseo/backlinks/referring-domains): new and lost referring domains are the trend that matters.
 
 ## 2. What it ranks for
 
@@ -30,12 +30,12 @@ For one domain and, optionally, a market (country) and a short list of known com
 
 ## 4. Competitors and demand
 
-6. Read @[DataForSEO · Competitors](alexandria:dataforseo/domains/competitors) and compare the top three on authority and organic traffic.
+6. Read @[DataForSEO · Competitors](alexandria:dataforseo/domains/competitors) and compare the top three on shared keywords and organic traffic.
 7. For the site's main topics, read @[Trends · Interest over time](alexandria:firecrawl-trends/trends/interest_over_time) to see whether demand is rising or falling, and @[DataForSEO · Keyword ideas](alexandria:dataforseo/keywords/ideas) for gaps competitors rank for.
 
 ## Write the report
 
-- **Scorecard:** authority, referring domains and their trend, organic keywords and traffic, organic share of visits.
+- **Scorecard:** DataForSEO rank (its own link-based score, not Domain Authority), referring domains and their trend, organic keywords and traffic, organic share of visits.
 - **Fix first:** pages losing rank or traffic, lost links worth reclaiming.
 - **Quick wins:** keywords in positions 4 to 20 with volume, and the page to improve for each.
 - **Gaps:** keywords and topics the competitors win that the site has no page for.
