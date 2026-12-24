@@ -30,4 +30,4 @@ For one Meta advertising vertical and the client's core product term. The first 
 - **Over-indexed vs crowded:** archetypes that win more than their share, and ones everyone uses.
 - **Untapped:** organic hook patterns no paid ad in the vertical uses yet.
 - **First drafts:** five opening lines for the client, each labelled with its archetype.
-- **Sources:** cite each example. Upspring covers Meta ads; Oriane is an index, not a live feed. Say what could not be found rather than guessing.
+- **Sources:** cite each example. Upspring covers Meta and Google ads, but `min_impressions` keeps Meta ads only; Oriane is an index, not a live feed. Say what could not be found rather than guessing.

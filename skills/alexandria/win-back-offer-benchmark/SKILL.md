@@ -18,7 +18,7 @@ For one subscription product and three to five competitors (their domains and ap
 
 1. Resolve each competitor with @[Upspring · Advertiser by domain](alexandria:upspring/advertisers/by-domain) (`domain`). Keep the **advertiser id** and the vertical it is filed under.
 2. Read the funnel ids for that vertical with @[Upspring · Vertical vocabulary](alexandria:upspring/taxonomy/vertical) (`vertical`) and pick the bottom-of-funnel and returning-customer ones.
-3. List live ads with @[Upspring · Browse ads](alexandria:upspring/ads/browse) (`advertiser_id`, `is_active=true`, `funnel` = those ids, `order_by=best`), then open the strongest five with @[Upspring · Ad detail](alexandria:upspring/ads/detail) (`id`). Record the **offer** (discount, free months, trial extension, bonus content) and what the landing page asks for.
+3. List live ads with @[Upspring · Browse ads](alexandria:upspring/ads/browse) (`advertiser_id`, `is_active=true`, `funnel` = those ids, `order_by=best`) and again with `order_by=recent` for rows whose `platform` is `google`, which `best` can rank low. Then open the strongest five with @[Upspring · Ad detail](alexandria:upspring/ads/detail) (`id`). Record the **offer** (discount, free months, trial extension, bonus content) and what the landing page asks for.
 
 ## 2. Offer ladders inside the app
 
@@ -30,4 +30,4 @@ For one subscription product and three to five competitors (their domains and ap
 - **Offer table:** competitor, ad offer, intro offers, cheapest monthly and annual price, ad or app id behind each.
 - **Why people leave:** the top three reasons, each quoted from a review.
 - **Recommendation:** one win-back offer that beats the market without undercutting your own annual price, and the message to lead with.
-- **Sources:** cite each offer to its ad id or app id. Upspring covers Meta ads only and the App Store shows public price points only; say what could not be found rather than guessing.
+- **Sources:** cite each offer to its ad id or app id. Upspring covers Meta and Google ads only and the App Store shows public price points only; say what could not be found rather than guessing.
