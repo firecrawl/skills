@@ -30,4 +30,4 @@ For one subscription product and three to five competitors (their domains and ap
 - **Offer table:** competitor, ad offer, intro offers, cheapest monthly and annual price, ad or app id behind each.
 - **Why people leave:** the top three reasons, each quoted from a review.
 - **Recommendation:** one win-back offer that beats the market without undercutting your own annual price, and the message to lead with.
-- **Sources:** cite each offer to its ad id or app id. Upspring covers Meta and Google ads only and the App Store shows public price points only; say what could not be found rather than guessing.
+- **Sources:** cite each offer to its ad id or app id. Upspring lists Meta ads and YouTube video ads only, not Google Search or Display ads, and the App Store shows public price points only; say what could not be found rather than guessing.
