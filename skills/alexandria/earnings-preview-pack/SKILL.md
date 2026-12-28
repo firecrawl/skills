@@ -26,13 +26,13 @@ For one listed company, given ticker and exchange. The KPIs chosen in step 2 fra
 ## 3. Where the street is
 
 4. Read @[Benzinga · Consensus ratings](alexandria:benzinga/calendar/consensus-ratings) (parameters[tickers]) for the rating mix, then @[Benzinga · Analyst ratings](alexandria:benzinga/calendar/ratings) (parameters[tickers], parameters[date_from] 30 days back) for target changes heading into the print.
-5. Check @[Benzinga · Unusual options activity](alexandria:benzinga/signals/options-activity) (parameters[tickers], parameters[date_from] seven days back): large sweeps at or above the ask show which way money is leaning.
+5. Check @[Benzinga · Unusual options activity](alexandria:benzinga/signals/options-activity) (parameters[tickers], parameters[date_from] seven days back): the balance of bullish and bearish sweeps shows which way money is leaning. It carries no order size or premium.
 
 ## Write the preview
 
 - **Setup:** date, status, and the one-line debate.
 - **KPI table:** last eight quarters, management's promise, and what would count as a beat or miss.
 - **Street:** rating mix, recent target moves with firms.
-- **Positioning:** options flow direction and size.
+- **Positioning:** options flow direction, and how many bullish and bearish orders are behind it.
 - **Three numbers to watch,** and what would surprise.
 - **Sources:** cite every figure to the capability and record it came from. Say what could not be found rather than guessing.
